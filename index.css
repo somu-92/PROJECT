@@ -1,0 +1,14 @@
+h1{
+    color: rgb(126, 67, 121);
+    background-color: aquamarine;
+    padding: 10px;
+    font-family: cursive;
+}
+body{
+    background-color: bisque;
+    padding: 10px;
+}
+p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: medium;
+}
